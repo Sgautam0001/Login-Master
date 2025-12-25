@@ -1,11 +1,10 @@
-# Login-with-SQLite
+# Login-Master (Android)
 
-Register & Login App with SQLite DB
+A simple Android Login UI project (email/password) built with Android Studio + Gradle.  
+Great for beginners to understand basic screens, input validation flow, and navigation.
 
-It is a Simple Registration and Login android app with SQLite Database which also works when user is not connected to internet.
-
-It is built to work on Android 5.1 & above
-
-Technologies used: Android, Java, XML, SQLite
+---
 
 
+
+<img width="447" height="768" alt="Screenshot 2025-12-25 at 10 20 30 PM" src="https://github.com/user-attachments/assets/67b0b779-a085-4099-bd63-da22e4475ae0" />
